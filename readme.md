@@ -1,6 +1,6 @@
 # Generator Numerów Nadawczych
 
-**Autor:** Erwin Słabuszewski  
+**Autor:** huSk  
 **Licencja:** MIT
 
 ## Opis
@@ -122,7 +122,7 @@ Ten projekt jest objęty licencją MIT. Pełny tekst licencji znajduje się w pl
 
 # Shipment Number Generator
 
-**Author:** Erwin Słabuszewski  
+**Author:** huSk  
 **License:** MIT
 
 ## Description
@@ -239,3 +239,12 @@ After launching the application, a window with three tabs will appear:
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/husk/husk-lockup-light.svg">
+  <img src="brand/husk/husk-lockup-dark.svg" alt="huSk" width="120">
+</picture>
+
+Zrobione przez **huSk**

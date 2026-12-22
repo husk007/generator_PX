@@ -25,7 +25,7 @@ def pomoc():
     """Wyświetla informacje o programie."""
     info = (
         "Generator Numerów Nadawczych\n"
-        "Autor: Erwin Słabuszewski\n"
+        "<(•)> Zrobione przez huSk\n"
         "Licencja: MIT\n"
         "Projekt na GitHub: https://github.com/husk007/generator_PX"
     )
